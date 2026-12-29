@@ -1,0 +1,8 @@
+- name: bug
+  color: d73a4a
+- name: enhancement
+  color: a2eeef
+- name: ci
+  color: "000000"
+- name: ci
+  color: "111111"

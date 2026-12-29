@@ -1,0 +1,6 @@
+traces:
+  - "src/trace/**"
+web:
+  - "src/web/**"
+ci:
+  - ".github/workflows/**"
