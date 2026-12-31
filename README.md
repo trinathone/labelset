@@ -87,7 +87,7 @@ python3 -m unittest discover -s tests
 
 ## Related tools
 
-Part of a series of small deterministic audits for agent-era repos: [orphancheck](https://github.com/trinathone/orphancheck) (required status checks no job can report), [laneclash](https://github.com/trinathone/laneclash) (concurrency groups cancelling each other), [truststale](https://github.com/trinathone/truststale) (executable config inside already-trusted folders), [galaxyfallback](https://github.com/trinathone/galaxyfallback) (Ansible projects that cannot install without Galaxy).
+Part of a series of small deterministic audits for agent-era repos: [orphancheck](https://github.com/trinathone/orphancheck) (required status checks no job can report), [laneclash](https://github.com/trinathone/laneclash) (concurrency groups cancelling each other), [truststale](https://github.com/trinathone/truststale) (executable config inside already-trusted folders), [galaxyfallback](https://github.com/trinathone/galaxyfallback) (Ansible projects that cannot install without Galaxy), [publishgate](https://github.com/trinathone/publishgate) (can a plain branch push alone publish a release), [goworkshadow](https://github.com/trinathone/goworkshadow) (go.work replaces shadowing go.mod versions).
 
 ## License
 
